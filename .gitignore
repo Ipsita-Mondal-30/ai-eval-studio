@@ -20,12 +20,9 @@ frontend/.npm/
 *.tsbuildinfo
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -56,3 +53,4 @@ projects/*
 
 # DeepEval
 .deepeval
+config.bat
